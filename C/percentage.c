@@ -9,3 +9,4 @@ void main()
     printf("sum=%d",sum);
     printf("\nper=%d",per);
 }
+
